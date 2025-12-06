@@ -82,7 +82,7 @@ const LifePOVGame = () => {
   // Ending images mapping
   const ENDING_IMAGES = {
     consulting: "/images/GameofLifeConsultant.jpg",
-    ventures: "/images/GameofLifeEntrepreneur.jpg",
+    ventures: "/images/GameofLifeEntreprenuer.jpg",
     love: "/images/GameofLifeLove.jpg",
     family: "/images/GameofLifeFamily.jpg"
   };
